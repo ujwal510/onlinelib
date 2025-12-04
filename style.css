@@ -1,0 +1,110 @@
+.header {
+  position: relative;
+  z-index: 5;
+  width: 100%;
+  margin: 0;
+  box-sizing: border-box;
+  color: #4E4E4E;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.42857143;
+}
+
+.navbar-default{
+  background-color: #14425d;
+  background-position-x: -50px;
+  background-repeat: no-repeat;
+  margin-bottom: 0;
+  border-color: #ECECEC;
+  min-height: 0;
+}
+
+.navbar-static-top {
+  z-index: 1000;
+  border-width: 0 0 1px;
+}
+
+.navbar {
+  position: relative;
+  border: 1px solid transparent;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.42857143;
+}
+
+.container{
+  padding: 0;
+  margin-right: auto;
+  margin-left: auto;
+  box-sizing: border-box;
+  color: #4E4E4E;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.42857143;
+}
+
+.navbar-default .navbar-toggle {
+  border-color: #ddd;
+  position: relative;
+  float: right;
+  margin-right: 15px;
+  padding: 9px 10px;
+  margin-top: 8px;
+  margin-bottom: 8px;
+  background-color: transparent;
+  background-image: none;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  
+}
+
+button {
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  cursor: pointer;
+  text-transform: none;
+  overflow: visible;
+  color: inherit;
+  font: inherit;
+  margin: 0;
+  box-sizing: border-box;
+}
+.navbar-brand-container {
+    justify-content: space-between;
+    padding-right: 20px;
+    display: flex;
+  align-items: center;
+  position: relative;
+  color: #4E4E4E;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.42857143;
+  }
+
+  .header-logo {
+  display: block;
+  white-space: nowrap;
+  outline: none;
+  background-color: transparent;
+  box-sizing: border-box;
+  font-family: inherit;
+  font-weight: 500;
+  line-height: 1.1;
+  width: auto;
+  height: auto;
+  text-indent: 0;
+  color: #fff;
+  font-size: 28px;
+  text-transform: uppercase;
+  margin: 5px 5px 0 10px;
+    font-size: 22px;
+  }
+
+.header-logo img {
+  height: 30px;
+  vertical-align: text-bottom;
+  box-sizing: border-box;
+}
